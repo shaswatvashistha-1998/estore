@@ -8,7 +8,7 @@ trigger:
 #when ay chage happens to master it will trigger this pipeline
 
 pool:
-  name: 'Default'
+  vmImage: 'windows-latest'
 
 variables:
   solution: '**/*.sln'
